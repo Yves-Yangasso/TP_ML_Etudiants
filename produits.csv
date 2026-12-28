@@ -1,0 +1,151 @@
+produit_id,categorie,ventes_mois,marge_pct,jours_stock,variabilite_pct
+P001,Riz,789,8.8,9,16
+P002,Boissons,252,21.8,31,54
+P003,Épicerie fine,177,29.8,30,22
+P004,Sucre,893,7.5,6,15
+P005,Entretien,46,11.4,134,34
+P006,Thé et café,139,33.6,24,21
+P007,Conserves,16,14.6,109,55
+P008,Huiles,900,8.0,9,13
+P009,Riz,1164,8.5,9,12
+P010,Conserves,37,15.4,86,41
+P011,Biscuits,287,19.5,27,73
+P012,Huiles,868,6.7,9,10
+P013,Biscuits,330,18.9,14,76
+P014,Thé et café,198,27.9,27,28
+P015,Cosmétiques,65,32.0,21,23
+P016,Sucre,643,7.2,7,6
+P017,Biscuits,248,17.0,19,79
+P018,Cosmétiques,153,28.7,24,27
+P019,Lait,519,12.1,12,15
+P020,Riz,1164,13.8,12,17
+P021,Biscuits,215,17.9,19,73
+P022,Épicerie fine,144,27.4,51,24
+P023,Épicerie fine,79,35.3,22,22
+P024,Lait,1102,10.0,11,14
+P025,Papeterie,41,8.6,85,48
+P026,Boissons,303,20.8,26,58
+P027,Riz,1148,7.7,10,18
+P028,Lait,849,12.5,6,13
+P029,Thé et café,51,32.3,20,25
+P030,Entretien,16,10.3,100,54
+P031,Biscuits,415,24.3,25,59
+P032,Entretien,22,19.5,136,45
+P033,Épicerie fine,184,34.0,23,31
+P034,Conserves,64,16.8,87,28
+P035,Biscuits,438,21.7,27,77
+P036,Thé et café,116,30.5,33,20
+P037,Thé et café,115,23.9,24,16
+P038,Riz,591,12.9,13,24
+P039,Thé et café,199,32.4,20,22
+P040,Biscuits,54,15.8,24,66
+P041,Boissons,349,18.3,26,72
+P042,Sucre,1145,11.2,14,20
+P043,Biscuits,387,20.9,21,59
+P044,Jus,233,21.9,33,61
+P045,Épicerie fine,176,31.9,32,27
+P046,Boissons,109,23.4,20,66
+P047,Lait,758,8.3,9,13
+P048,Lait,507,8.7,6,14
+P049,Cosmétiques,112,27.7,27,18
+P050,Thé et café,145,27.5,16,27
+P051,Lait,690,12.6,6,3
+P052,Lait,1165,9.9,10,15
+P053,Boissons,66,17.7,29,70
+P054,Papeterie,42,13.6,113,34
+P055,Biscuits,273,21.7,21,69
+P056,Entretien,39,7.3,102,41
+P057,Conserves,43,17.8,96,25
+P058,Biscuits,187,21.4,20,63
+P059,Papeterie,15,13.2,98,40
+P060,Boissons,149,21.4,23,63
+P061,Sucre,891,10.3,5,9
+P062,Jus,237,20.3,26,60
+P063,Papeterie,49,16.2,108,43
+P064,Huiles,1046,14.1,8,11
+P065,Huiles,669,11.0,8,17
+P066,Jus,131,24.4,29,54
+P067,Lait,737,9.1,11,18
+P068,Conserves,61,14.8,105,29
+P069,Boissons,285,19.7,24,62
+P070,Épicerie fine,195,27.6,19,25
+P071,Thé et café,146,32.8,34,17
+P072,Conserves,33,16.7,108,34
+P073,Conserves,38,13.3,68,51
+P074,Cosmétiques,73,39.1,41,24
+P075,Thé et café,9,36.2,23,14
+P076,Cosmétiques,81,28.8,25,23
+P077,Boissons,310,18.3,23,67
+P078,Biscuits,243,21.0,40,63
+P079,Boissons,338,22.9,18,83
+P080,Boissons,248,22.1,21,60
+P081,Riz,1030,9.1,11,15
+P082,Sucre,812,4.9,10,20
+P083,Huiles,886,10.1,6,9
+P084,Conserves,53,12.8,99,42
+P085,Sucre,481,8.0,11,18
+P086,Thé et café,197,24.3,22,24
+P087,Jus,285,18.8,28,76
+P088,Conserves,28,13.4,126,36
+P089,Huiles,937,9.6,11,11
+P090,Lait,961,10.3,6,9
+P091,Épicerie fine,73,28.2,33,24
+P092,Lait,1137,13.2,7,10
+P093,Papeterie,5,12.5,134,50
+P094,Boissons,162,17.0,26,71
+P095,Boissons,310,22.9,26,65
+P096,Papeterie,42,12.8,125,28
+P097,Boissons,449,19.1,24,66
+P098,Entretien,11,7.3,88,29
+P099,Boissons,282,18.8,30,77
+P100,Cosmétiques,118,31.7,15,19
+P101,Lait,1004,9.1,9,15
+P102,Thé et café,149,37.4,29,14
+P103,Sucre,761,9.1,7,15
+P104,Épicerie fine,185,29.5,17,14
+P105,Thé et café,78,29.9,40,21
+P106,Huiles,874,7.9,7,15
+P107,Épicerie fine,139,29.4,21,24
+P108,Riz,673,9.7,8,16
+P109,Riz,880,9.4,11,15
+P110,Conserves,44,7.3,99,37
+P111,Conserves,30,13.7,86,25
+P112,Papeterie,29,8.0,149,49
+P113,Thé et café,45,30.7,39,19
+P114,Huiles,944,8.3,9,9
+P115,Cosmétiques,89,26.6,23,29
+P116,Riz,840,7.1,9,18
+P117,Papeterie,44,16.8,121,30
+P118,Lait,754,10.1,8,13
+P119,Entretien,32,7.2,84,42
+P120,Jus,248,20.9,26,77
+P121,Épicerie fine,73,26.1,24,14
+P122,Jus,324,26.3,31,79
+P123,Sucre,1156,10.6,8,7
+P124,Boissons,284,19.9,23,80
+P125,Lait,1063,6.6,7,6
+P126,Thé et café,167,30.0,19,31
+P127,Épicerie fine,81,29.1,30,25
+P128,Lait,604,8.9,8,17
+P129,Huiles,673,10.7,5,13
+P130,Épicerie fine,118,27.3,37,30
+P131,Riz,621,8.2,11,17
+P132,Épicerie fine,21,30.7,28,22
+P133,Épicerie fine,160,29.2,36,20
+P134,Lait,1052,6.7,8,15
+P135,Boissons,339,23.1,34,77
+P136,Boissons,241,24.1,20,62
+P137,Cosmétiques,143,30.3,17,18
+P138,Thé et café,152,36.7,26,21
+P139,Jus,230,20.3,23,62
+P140,Huiles,962,8.3,7,22
+P141,Sucre,859,11.7,6,22
+P142,Conserves,29,11.9,90,34
+P143,Épicerie fine,107,33.9,17,21
+P144,Conserves,40,12.6,126,39
+P145,Épicerie fine,151,35.2,22,14
+P146,Entretien,46,12.3,102,46
+P147,Entretien,32,14.0,152,54
+P148,Thé et café,208,27.2,25,23
+P149,Entretien,38,13.3,119,33
+P150,Riz,753,11.5,8,13

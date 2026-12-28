@@ -1,0 +1,5 @@
+TP Machine learning - Module 4 - L3 AIGE
+1. Garder les fichiers .csv dans le meme dossier que les notebooks.
+2. Jupyter : pip install notebook pandas matplotlib scikit-learn
+3. Google Colab : ouvrir le notebook, puis importer le .csv correspondant (icone dossier a gauche).
+TP1 : livraisons.csv | TP2 : factures.csv | TP3 : produits.csv | TP4 : aucun fichier
